@@ -1,0 +1,50 @@
+name: gramlink
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^3.0.0
+  flutter_localizations: # Make sure this is here
+    sdk: flutter
+  intl: ^0.20.2 # And this
+  pinput: ^5.0.2
+  image_picker: ^1.1.2
+  table_calendar: ^3.1.2
+  shared_preferences: ^2.2.3 # Or the latest version
+  google_maps_flutter: ^2.6.1
+  just_audio: ^0.10.5
+  firebase_core: ^4.1.0 # Make sure you have this from flutterfire configure
+  firebase_auth: ^6.0.2
+  lottie: ^3.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # --- ADD THIS LINE ---
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+# --- AND ADD THIS ENTIRE SECTION AT THE END ---
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/icon.png" # Make sure your icon is here
+
+  assets:
+    - assets/animation/animation.json
+    - assets/icon/icon.png
+    - assets/portfolioimages/work1.png
+    - assets/portfolioimages/work2.png
+    - assets/portfolioimages/work3.jpg
+    - assets/icon/vegetable_marker.png
+    - assets/icon/service_marker.png
